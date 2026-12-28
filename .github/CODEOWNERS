@@ -1,0 +1,11 @@
+# Default owner for everything in the repo
+* @LLDevLab
+
+# Library source
+/LLDev.TI.CC2531/ @LLDevLab
+
+# Tests
+/LLDev.TI.CC2531.Tests/ @LLDevLab
+
+# CI and repo configuration
+/.github/ @LLDevLab
